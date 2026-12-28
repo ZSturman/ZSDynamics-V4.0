@@ -1,7 +1,6 @@
 import { FiLinkedin } from "react-icons/fi";
 import { BsTwitterX } from "react-icons/bs";
 import { FaGithub } from "react-icons/fa";
-import { FaPhone } from "react-icons/fa";
 import { FaEnvelope } from "react-icons/fa";
 import { FaFileAlt } from "react-icons/fa";
 
@@ -22,18 +21,13 @@ const socialMediaLinks: SocialMediaLink[] = [
       icon: FaGithub,
     },
     {
-      title: "phone",
-      href: "[phone removed]",
-      icon: FaPhone,
-    },
-    {
       title: "email",
       href: "mailto:zasturman@gmail.com",
       icon: FaEnvelope,
     },
     {
       title: "resume",
-      href: "/ZacharySturman_Resume.pdf",
+      href: "https://zacharysturman.com/resume",
       icon: FaFileAlt,
     },
   ];

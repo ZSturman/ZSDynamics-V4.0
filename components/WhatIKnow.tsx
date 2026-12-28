@@ -14,7 +14,7 @@ const WhatIKnow = () => {
         <motion.a
           className={`text-3xl text-center text-dark-shade p-2 rounded-lg hover:bg-dark-shade hover:text-lightest-shade  font-semibold mb-6`}
           whileHover={{ scale: 1.1, rotate: `2deg` }}
-          href="/ZacharySturman_Resume.pdf"
+          href="https://zacharysturman.com/resume"
         >
           <h2>What I Know</h2>
         </motion.a>
@@ -54,7 +54,7 @@ const WhatIKnow = () => {
            className="flex-row flex items-center justify-center hover:bg-dark-shade hover:text-lightest-shade rounded-md"
            
             whileHover={{ scale: 1.1, rotate: `-2deg` }}
-            href="/ZacharySturman_Resume.pdf"
+            href="https://zacharysturman.com/resume"
           >
             and more...
           </motion.a>

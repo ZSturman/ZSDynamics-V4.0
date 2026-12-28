@@ -39,7 +39,7 @@ export const mainLinks: SocialMediaLink[] = [
   },
   {
     title: "Resume",
-    href: "/ZacharySturman_Resume.pdf",
+    href: "https://zacharysturman.com/resume",
     icon: FaFileAlt,
   },
 ];
